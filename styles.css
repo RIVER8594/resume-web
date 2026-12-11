@@ -28,7 +28,7 @@ a:focus-visible { outline: 2px solid #151515; outline-offset: 4px; }
 .hero-lion { opacity: .21; }
 .hero-lion-still { display: none; }
 .hero-lion-still.show-fallback { display: block; opacity: .2; }
-.portrait { position: absolute; z-index: 3; right: 202px; top: 67px; width: 321px; height: auto; }
+.portrait { position: absolute; z-index: 3; right: 171px; top: 22.5px; width: 454.5px; height: auto; }
 .hero-rule { position: absolute; z-index: 3; left: 413px; right: calc(100% - 1100px); bottom: 0; height: 205px; border-right: 4px solid #080808; border-bottom: 4px solid #080808; pointer-events: none; }
 
 .entrance { animation: arrive .8s cubic-bezier(.22,1,.36,1) both; }
@@ -173,7 +173,7 @@ a:focus-visible { outline: 2px solid #151515; outline-offset: 4px; }
   .hero-slogan { width: 190px; height: auto; left: 18px; top: 115px; }
   .bagua { width: 390px; left: 0; top: 295px; }
   .hero-lion, .hero-lion-still { width: 275px; height: 275px; right: -20px; top: 352px; }
-  .portrait { width: 230px; right: 38px; top: 350px; }
+  .portrait { width: 290px; right: 0; top: 315px; }
   .hero-rule { left: 32px; right: 0; height: 180px; }
   .profile { display: flex; flex-direction: column; width: 100%; }
   .profile-left-content { padding: 68px 32px 80px; }
@@ -225,7 +225,7 @@ a:focus-visible { outline: 2px solid #151515; outline-offset: 4px; }
 
 @media (max-width: 380px) {
   .hero-slogan { width: 175px; }
-  .portrait { right: 12px; }
+  .portrait { right: 0; }
   .timeline-row { gap: 10px; padding-left: 8px; }
   .timeline-row img { width: 65px; height: 65px; }
   .timeline-row p, .timeline-row strong { font-size: 13px; }
